@@ -17,3 +17,5 @@ United.Constructor( {
 **Attention l'ordre est très important ! **
 
 Découvrons maintenant ensemble les différentes class et modules : 
+
+[Constructeur de scène.](https://github.com/fraxken/Craftstudio-united/wiki/SceneConstructor)
