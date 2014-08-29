@@ -1,31 +1,31 @@
 # SceneConstructor 
 
-Cet class va servir à analyser vos objets en scène et les triers en différente catégories. Catégories que vous pouvez d'ailleurs ajouter vous même en modifiant la variable Regex qui ressemble par défault à celà : 
-
-```lua
-SC.Regex = {
-    ["input_"] = "input",
-    ["lang_"] = "lang",
-    ["container_"] = "container"
-}
-```
-
-**Le système ne prend pas en compte la casse, alors pas la peine de mettre de majuscule !**
+Le principe de cet metatable est simple, construire et stocker tout le gameobjects de la scène dans un tableau séparer en catégorie distincte que vous pouvez vous-même créer et modifier. Le but est de pouvoir communiquer et jouer avec des groupes d'objets de manière rapide et performante. 
 
 ## Dépendances 
 * Aucune 
 
 ## Base du système.
 
-Pour pouvoir utiliser cet class vous allez devoir faire un scanroom dans un de fichier de jeu. (**Attention la class UserInterface fait un scanroom automatique si il n'est pas encore fait**). 
+Pour pouvoir utiliser cet class vous allez devoir faire un scanroom dans un des fichiers de votre jeu. En général le fichier qui serait considérer comme "**INDEX**" de votre scène.
 
 ```lua
+-- Exemple dans mon fichier UI qui est mon fichier principal de ma scène.
 function Behavior:Awake()
+    -- Pas d'inquiétude, elle fait le café toute seule ! 
     SceneConstructor:Scanroom()
 end
 ```
 
 ## Les différentes commandes possible.
+
+### AddTag(tag) 
+
+Ajouter un tag au système de construction, par exemple vous avez un niveau avec plusieurs Plaque qui bouge ! 
+```lua
+-- Le constructor ici suivit de l'ajout du nouveau tag dans la construction de scène.
+SceneConstructor:AddTag("plaque") 
+```
 
 ### Get(tag)
 Permet de retourner un tableau avec tout les gameObjets contenant le tag argument, exemple : 
@@ -53,7 +53,7 @@ Si dans votre scène vous aviez ajouter par exemple deux gameObjets avec des nom
 
 ### Echo(tag)
 
-Le même résultat que précédemment sauf que vous n'avez pas besoin de print les objets, là class s'en charge lui-même. 
+Le même résultat que précédemment sauf que vous n'avez pas besoin de print les objets, là class s'en charge elle-même. 
 
 ```lua
 function Behavior:Awake()
@@ -62,16 +62,23 @@ function Behavior:Awake()
 end
 ```
 
+```lua
+-- Rapport d'éxecution.
+1	Input_mdr
+2	Input_xd
+3	Input_test2
+```
+
 ### Destroy(tag)
 
-Supprime tout les objets de type " tag ".
+Supprime tout les objets de type "tag".
 ```lua
 SceneConstructor:Destroy("input")
 ```
 
 ### Message(tag,fonction,behavior)
 
-Envoie un message à tout les objets de type "tag"
+Envoie un message à tout les objets de type "tag". Pour faire court c'est une boucle de SendMessage.
 
 ```lua
 SceneConstructor:Message("input","Function",{test="lol"})
