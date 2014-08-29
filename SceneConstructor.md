@@ -45,6 +45,7 @@ end
 Si dans votre scène vous aviez ajouter par exemple deux gameObjets avec des noms de type : Input_ alors le get vous les retournera. Dans notre cas voiçi ce que la console affiche.
 
 ```lua
+-- Rapport d'éxecution.
 1	Input_mdr
 2	Input_xd
 3	Input_test2
