@@ -15,6 +15,16 @@ TASK:New("BoucleTest",60,function(T)
 end)
 ```
 
+```lua
+-- Rapport d’exécution 
+0
+1 
+2
+...
+59
+60
+```
+
 ## Connaître l'architecture du tableau qui contient les tâches 
 
 ```lua
