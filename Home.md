@@ -29,7 +29,7 @@ Découvrons ensemble les différentes class et modules :
 Des class plus simple mais très pratique : 
 
 * [Timer](http://google.fr)
-* [Font](http://google.fr)
+* [Font](https://github.com/fraxken/Craftstudio-united/wiki/Font)
 * [Ascii](http://google.fr)
 * [Lang](http://google.fr)
 
