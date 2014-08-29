@@ -19,13 +19,15 @@ end
 
 ## Les différentes commandes possible.
 
-### AddTag(tag) 
+### AddTag(tag,value) 
 
 Ajouter un tag au système de construction, par exemple vous avez un niveau avec plusieurs Plaque qui bouge ! 
 ```lua
 -- Le constructor ici suivit de l'ajout du nouveau tag dans la construction de scène.
-SceneConstructor:AddTag("plaque") 
+SceneConstructor:AddTag("plaque_","plaque") 
 ```
+
+**Attention le système ne prend pas en compte la casse. **
 
 ### Get(tag)
 Permet de retourner un tableau avec tout les gameObjets contenant le tag argument, exemple : 
@@ -51,14 +53,14 @@ Si dans votre scène vous aviez ajouter par exemple deux gameObjets avec des nom
 3	Input_test2
 ```
 
-### Echo(tag)
+### Echo(tag,name)
 
 Le même résultat que précédemment sauf que vous n'avez pas besoin de print les objets, là class s'en charge elle-même. 
 
 ```lua
 function Behavior:Awake()
     SceneConstructor:Scanroom()
-    SceneConstructor:Echo("input")
+    SceneConstructor:Echo("input",true) -- true si vous voulez le nom des gameObjets
 end
 ```
 
