@@ -32,7 +32,7 @@ Découvrons ensemble les différentes class et modules, pas d'inquiétude vous n
 * [Core de la framework](https://github.com/fraxken/Craftstudio-united/wiki/United-core)
 * [Constructeur de scène.](https://github.com/fraxken/Craftstudio-united/wiki/SceneConstructor)
 * [Tâche de fond](https://github.com/fraxken/Craftstudio-united/wiki/Gestion-des-t%C3%A2ches)
-* [UserInterface](http://google.fr/)
+* [UserInterface](https://github.com/fraxken/Craftstudio-united/wiki/UserInterface)
 
 Des class plus simple mais très pratique : 
 
