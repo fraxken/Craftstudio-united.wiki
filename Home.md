@@ -36,7 +36,7 @@ Découvrons ensemble les différentes class et modules :
 
 Des class plus simple mais très pratique : 
 
-* [Timer](http://google.fr)
+* [Timer](https://github.com/fraxken/Craftstudio-united/wiki/Timer)
 * [Font](https://github.com/fraxken/Craftstudio-united/wiki/Font)
 * [Ascii](http://google.fr)
 * [Lang](https://github.com/fraxken/Craftstudio-united/wiki/Language)
