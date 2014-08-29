@@ -47,6 +47,17 @@ Des class plus simple mais très pratique :
 
 Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la framework United, mais aussi les Class qui constitue UserInterface comme Scroll, Fade etc.
 
+**Novice function**
+
+***
+
+**Animation function**
+
+***
+
+**Stylesheets**
+
+
 ## SceneAction (en pratique) 
 
 
