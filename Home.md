@@ -2,6 +2,8 @@ Bienvenue sur le wiki de la framework **United** pour le logiciel **CraftStudio*
 
 Pour commencez les bases vont être de construire les metatables nécessaires à votre projet dans un fichier en fin de frameworks. Exemple : 
 
+![](http://lib.antarka.com/wiki/bootposition.jpg)
+
 ```lua
 -- L'utilisateur appelle les class qu'il à envie d'utiliser.
 United.Constructor( {
