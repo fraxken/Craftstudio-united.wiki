@@ -5,7 +5,7 @@ Pour commencez les bases vont être de construire les metatables nécessaires à
 ![](http://lib.antarka.com/wiki/bootposition.jpg)
 
 ```lua
--- L'utilisateur appelle les class qu'il à envie d'utiliser.
+-- L'utilisateur appelle les Class qu'il a envie d'utiliser.
 United.Constructor( {
     "Font", 
     "Lang", 
