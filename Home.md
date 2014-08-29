@@ -40,3 +40,13 @@ Des class plus simple mais très pratique :
 Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la framework United, mais aussi les Class qui constitue UserInterface comme Scroll, Fade etc...
 
 ## SceneAction (en pratique) 
+
+
+***
+
+## FAQ
+
+### Ordre des fichiers ? 
+* _Constructor[important] tout en haut. (le reste n'a pas de réel importance).  
+* Le fichier boot avant les fichiers script de jeu. 
+* Les fichiers de jeux tout en bas.
