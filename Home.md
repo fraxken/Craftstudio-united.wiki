@@ -38,7 +38,7 @@ Des class plus simple mais très pratique :
 
 * [Timer](https://github.com/fraxken/Craftstudio-united/wiki/Timer)
 * [Font](https://github.com/fraxken/Craftstudio-united/wiki/Font)
-* [Ascii](http://google.fr)
+* [Ascii](https://github.com/fraxken/Craftstudio-united/wiki/ASCII)
 * [Lang](https://github.com/fraxken/Craftstudio-united/wiki/Language)
 
 ***
