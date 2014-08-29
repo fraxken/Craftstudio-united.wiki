@@ -29,6 +29,8 @@ United.Constructor( {
 
 Découvrons ensemble les différentes class et modules, pas d'inquiétude vous n'êtes pas obligé à apprendre quoi ce soit pour le moment : 
 
+## Reference
+
 * [Core de la framework](https://github.com/fraxken/Craftstudio-united/wiki/United-core)
 * [Constructeur de scène.](https://github.com/fraxken/Craftstudio-united/wiki/SceneConstructor)
 * [Tâche de fond](https://github.com/fraxken/Craftstudio-united/wiki/Gestion-des-t%C3%A2ches)
@@ -43,7 +45,7 @@ Des class plus simple mais très pratique :
 
 ***
 
-## UserInterface (en pratique)
+## UserInterface (pratique et tutoriel)
 
 Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la framework United, mais aussi les Class qui constitue UserInterface comme Scroll, Fade etc.
 
