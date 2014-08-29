@@ -19,6 +19,7 @@ Certaines class ont des dépendances à d'autres class, alors faites attention. 
 
 Découvrons maintenant ensemble les différentes class et modules : 
 
+* [Core de la framework](https://github.com/fraxken/Craftstudio-united/wiki/United-core)
 * [Constructeur de scène.](https://github.com/fraxken/Craftstudio-united/wiki/SceneConstructor)
 * [Tâche de fond](https://github.com/fraxken/Craftstudio-united/wiki/Gestion-des-t%C3%A2ches)
 * [UserInterface](http://google.fr/)
