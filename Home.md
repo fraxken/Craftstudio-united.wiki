@@ -27,7 +27,7 @@ United.Constructor( {
 
 **Certaines class ont des dépendances à d'autres classes**, alors **faites attention**. Ces dépendances sont notifiées dans les documents liés à chacune d'entre elles.
 
-Découvrons ensemble les différentes class et modules : 
+Découvrons ensemble les différentes class et modules, pas d'inquiétude vous n'êtes pas obligé à apprendre quoi ce soit pour le moment : 
 
 * [Core de la framework](https://github.com/fraxken/Craftstudio-united/wiki/United-core)
 * [Constructeur de scène.](https://github.com/fraxken/Craftstudio-united/wiki/SceneConstructor)
