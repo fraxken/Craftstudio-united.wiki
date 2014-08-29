@@ -46,7 +46,7 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 
 ## FAQ
 
-### Ordre des fichiers ? 
-* _Constructor[important] tout en haut. (le reste n'a pas de réel importance).  
+### Ordre des fichiers du framework ? 
+* _Constructor[important] tout en haut. (le reste n'a pas de réelle importance).  
 * Le fichier boot avant les fichiers script de jeu. 
 * Les fichiers de jeux tout en bas.
