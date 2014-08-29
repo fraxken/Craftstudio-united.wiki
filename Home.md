@@ -5,13 +5,13 @@ Pour commencez les bases vont être de construire dans un fichier en fin de fram
 ```lua
 -- L'utilisateur appelle les class qu'il à envie d'utiliser.
 United.Constructor( {
-    "Font", -- Une gestion par bibliothèque des fonts présent dans le projet.
-    "Lang", -- Une gestion de langue par clé
-    "Ascii", -- Une gestion ascii pour les inputs
-    "SceneConstructor", -- Un constructeur de scène (il découpe la scène en tableau de catégorie).
-    "TaskCron", -- Une class " tâche ". 
-    "Stylesheets", -- Un module stylesheets pour l'userInterface 
-    "UserInterface" -- UI pour faire vos huds de manière simple
+    "Font", 
+    "Lang", 
+    "Ascii", 
+    "SceneConstructor",
+    "TaskCron", 
+    "Stylesheets", 
+    "UserInterface" 
 } )
 ```
 
