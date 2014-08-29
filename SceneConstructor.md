@@ -29,8 +29,12 @@ end
 
 ### Get(tag)
 Permet de retourner un tableau avec tout les gameObjets contenant le tag argument, exemple : 
+
+![](http://lib.antarka.com/wiki/objetscene.jpg)
+
 ```lua
 function Behavior:Awake()
+    SceneConstructor:Scanroom()
     local R = SceneConstructor:Get("input")
     for k,v in pairs(R) do
         print(k,v:GetName())
@@ -38,7 +42,24 @@ function Behavior:Awake()
 end
 ```
 
-Si dans votre scène vous aviez ajouter par exemple deux gameObjets avec des noms de type : Input_ alors le get vous les retournera.
+Si dans votre scène vous aviez ajouter par exemple deux gameObjets avec des noms de type : Input_ alors le get vous les retournera. Dans notre cas voiçi ce que la console affiche.
+
+```lua
+1	Input_mdr
+2	Input_xd
+3	Input_test2
+```
+
+### Echo(tag)
+
+Le même résultat que précédemment sauf que vous n'avez pas besoin de print les objets, là class s'en charge lui-même. 
+
+```lua
+function Behavior:Awake()
+    SceneConstructor:Scanroom()
+    SceneConstructor:Echo("input")
+end
+```
 
 ### Destroy(tag)
 
