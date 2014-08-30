@@ -18,8 +18,41 @@ function Behavior:Awake()
 end
 ```
 
-Voilà votre premier HUD fonctionne ! 
+Voilà votre premier HUD fonctionne ! Si vous souhaitez en apprendre plus je vous conseille de plutôt regarder la section pratique UserInterface. 
 
 ## La class et ces attributs.
 
-## Les functions
+**Variable global :** 
+
+Variable | Indication
+--- | --- 
+camera | Retourne le rendue de caméra.
+position | La profondeur de la caméra (par défaut 10,000)
+ray | Retourne la ray de la caméra orthographic qui pointe sur la souris
+web | Active la configuration web ou non (par défaut sur false)
+
+**Variable de stockage :** 
+
+Variable | Indication
+--- | --- 
+ObjectList | Tout les objets actif (position + animation)
+StrideList | Tout les sous containers actifs. 
+ActiveStride | La stride active.
+ActiveContainer | Le container actif 
+
+
+**Variable écran :** 
+
+Variable | Indication
+--- | --- 
+Screen.Size | La taille de l'écran (en pixel)
+Screen.Center | Le centre de l'écran (en unit)
+Screen.PTU | La mesure PixelToUnit 
+Screen.SSS | L'axe de l'écran le plus petit.
+
+
+## Vitale function
+
+## Core function
+
+## Animation function
