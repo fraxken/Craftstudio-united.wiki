@@ -65,7 +65,7 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 
 ***
 
-**Animation function [Prochain patch] **
+**Animation function [Prochain patch]**
 * [Ajouter une animation]()
 * [Animation par action]()
 
@@ -79,7 +79,7 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 
 ***
 
-**Input [en développement pour plus tard] **
+**Input [en développement pour plus tard]**
 * [Vue global]()
 * [Submit et Reset]()
 * [Type texte et déclinaison]()
