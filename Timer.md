@@ -27,8 +27,16 @@ end
 
 ### New(Loop,GoingWhile,DefautState,CallBack) 
 
+Crée un nouveau timer.
+
 ### Reset(Loop)
+
+Reset le temps maximum de la boucle. Utile si vous souhaitez réutiliser le même timer plusieurs fois a des temps différent.
 
 ### State(value)
 
+Change le status du timer. Si vous souhaitez par exemple le déactiver ou le réactiver. Si value = nil alors la state devient not state.
+
 ### Get() 
+
+Retourne le tick du timer.
