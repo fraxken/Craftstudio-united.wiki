@@ -53,7 +53,7 @@ Découvrons ensemble les différentes class et modules, pas d'inquiétude vous n
 
 **Annexes :** 
 
-* [Nouvelle function craftstudio]()
+* [Nouvelle function craftstudio](https://github.com/fraxken/Craftstudio-united/wiki/Craftstudio-function)
 * [Nouvelle index gameObject]()
 * [Storage]()
 
