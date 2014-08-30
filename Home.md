@@ -65,7 +65,7 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 
 ***
 
-**Animation function**
+**Animation function [Prochain patch] **
 * [Ajouter une animation]()
 * [Animation par action]()
 
@@ -79,7 +79,7 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 
 ***
 
-**Input**
+**Input [en développement pour plus tard] **
 * [Vue global]()
 * [Submit et Reset]()
 * [Type texte et déclinaison]()
@@ -87,7 +87,7 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 
 ***
 
-**Librairie**
+**Librairie [prochain patch]**
 * [Scroll]()
 * [Fade]()
 * [Popup]()
@@ -96,6 +96,7 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 
 ## SceneAction (en pratique) 
 
+En cours de développement. Une class encore très hypothétique. 
 
 ***
 
