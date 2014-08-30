@@ -42,7 +42,7 @@ Découvrons ensemble les différentes class et modules, pas d'inquiétude vous n
 * [Constructeur de scène.](https://github.com/fraxken/Craftstudio-united/wiki/SceneConstructor)
 * [Tâche de fond](https://github.com/fraxken/Craftstudio-united/wiki/Gestion-des-t%C3%A2ches)
 * [UserInterface](https://github.com/fraxken/Craftstudio-united/wiki/UserInterface)
-* [Stylesheets]()
+* [Stylesheets](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets)
 
 Des class plus simple mais très pratique : 
 
@@ -58,15 +58,41 @@ Des class plus simple mais très pratique :
 Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la framework United, mais aussi les Class qui constitue UserInterface comme Scroll, Fade etc.
 
 **Novice function**
+* [Switch et container]()
+* [Stride et sous-container]()
+* [Redimension de l'écran]()
+* [Positionnement]()
 
 ***
 
 **Animation function**
+* [Ajouter une animation]()
+* [Animation par action]()
 
 ***
 
 **Stylesheets**
+* [Commandes d'animation et position]()
+* [Commandes uniques]()
+* [Sous commandes]()
+* [Commandes d'action]()
 
+***
+
+**Input**
+* [Vue global]()
+* [Submit et Reset]()
+* [Type texte et déclinaison]()
+* [Traitement de données]()
+
+***
+
+**Librairie**
+* [Scroll]()
+* [Fade]()
+* [Popup]()
+* [Particules 2D]()
+* [Console]()
 
 ## SceneAction (en pratique) 
 
