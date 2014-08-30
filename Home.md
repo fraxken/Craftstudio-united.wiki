@@ -1,3 +1,10 @@
+### English note 
+
+A english version is incomming soon.
+
+***
+# French GUIDE
+
 Bienvenue sur le wiki de la framework **United** pour le logiciel **CraftStudio**. Une framework est un ensemble d'outil qui va vous **permettre de développer et gérer votre jeu plus facilement**. 
 
 ### Comment la framework fonctionne ? 
@@ -35,6 +42,7 @@ Découvrons ensemble les différentes class et modules, pas d'inquiétude vous n
 * [Constructeur de scène.](https://github.com/fraxken/Craftstudio-united/wiki/SceneConstructor)
 * [Tâche de fond](https://github.com/fraxken/Craftstudio-united/wiki/Gestion-des-t%C3%A2ches)
 * [UserInterface](https://github.com/fraxken/Craftstudio-united/wiki/UserInterface)
+* [Stylesheets]()
 
 Des class plus simple mais très pratique : 
 
