@@ -5,17 +5,17 @@ A english version is incomming soon.
 ***
 # French GUIDE
 
-Bienvenue sur le wiki de la framework **United** pour le logiciel **CraftStudio**. Une framework est un ensemble d'outil qui va vous **permettre de développer et gérer votre jeu plus facilement**. 
+Bienvenue sur le wiki du framework **United** pour le logiciel **CraftStudio**. Un framework est un ensemble d'outil qui va vous **permettre de développer et gérer votre jeu plus facilement**. 
 
-### Comment la framework fonctionne ? 
+### Comment le framework fonctionne ? 
 
-Chaque metatable de la framework est stocké dans une function ce qui leur empêche de s’exécuter au lancement direct du programme comme par défaut sur CraftStudio (Sauf pour le constructeur et quelques metatables de base vitale au fonctionnement de la framework).
+Chaque metatable du framework est stocké dans une function ce qui leur empêche de s’exécuter au lancement direct du programme comme par défaut sur CraftStudio (Sauf pour le constructeur et quelques metatables de base vitale au fonctionnement du framework).
 
 Le constructeur va construire chaque metatable en exécutant simplement les fonctions **Core** de chaque tableau préexistant, si à la fin il reste des tableaux non utiliser alors le constructeur les supprime de la mémoire RAM du programme. 
 
 ### Premier pas : 
 
-Pour commencer les bases vont être de construire les metatables nécessaires à votre projet dans un fichier en fin de frameworks. Exemple : 
+Pour commencer les bases vont être de construire les metatables nécessaires à votre projet dans un fichier en fin du framework. Exemple : 
 
 ![](http://lib.antarka.com/wiki/bootposition.jpg)
 
