@@ -53,6 +53,32 @@ Screen.SSS | L'axe de l'écran le plus petit.
 
 ## Vitale function
 
+#### New(env,autocreate,indexSwitch,callback)
+
+#### Create(callback)
+
+#### Update()
+
+#### GetTranslation()
+
+#### ScreenSize()
+
 ## Core function
 
+#### Switch(containerName)
+
+#### Zindex(Object,z)
+
+#### Pos(Object,x,y,resize)
+
+#### Atob(a,b)
+
 ## Animation function
+
+#### NewAnimation()
+
+#### StateAnimation()
+
+#### PlayAnimation()
+
+#### TriggerAnimation()
