@@ -16,6 +16,6 @@
 ### Math
 
 * [Timer](https://github.com/fraxken/Craftstudio-united/wiki/Timer)
-* [Ray]()
+* [Ray](https://github.com/fraxken/Craftstudio-united/wiki/Ray)
 
 ### UI
