@@ -65,7 +65,7 @@ Découvrons ensemble les différentes class et modules, pas d'inquiétude vous n
 Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la framework United, mais aussi les Class qui constitue UserInterface comme Scroll, Fade etc.
 
 **Novice function**
-* [Switch et container]()
+* [Switch et container](https://github.com/fraxken/Craftstudio-united/wiki/Switch-et-container)
 * [Stride et sous-container]()
 * [Redimension de l'écran]()
 * [Positionnement]()
