@@ -50,6 +50,7 @@ Découvrons ensemble les différentes class et modules, pas d'inquiétude vous n
 * [Font](https://github.com/fraxken/Craftstudio-united/wiki/Font)
 * [Ascii](https://github.com/fraxken/Craftstudio-united/wiki/ASCII)
 * [Lang](https://github.com/fraxken/Craftstudio-united/wiki/Language)
+* [Ray](https://github.com/fraxken/Craftstudio-united/wiki/Ray)
 
 **Annexes :** 
 
