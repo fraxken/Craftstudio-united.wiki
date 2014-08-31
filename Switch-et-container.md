@@ -28,4 +28,14 @@ Lancer votre jeu vos serers sur la page "**Accueil**", mais si vous appuyiez sur
 
 Je vous conseille de noter l'argument New pour crée votre HUD que vous pouvez trouver dans le référencement d'userinterface. 
 
+## SceneConstructor et container
+
+Par défaut si la construction n'a pas éter effectuer le HUD va s'en occuper lui même car il en a besoin. Et oui container fait partit des catégories présente dans la construction de scène! 
+
+#### Détails 
+
+Pas besoin de demander a switch "Container_Option", la function switch ajoutera le mot clé "Container_" elle même.
+
+
+
 `New(env,autocreate,indexSwitch,callback)`
