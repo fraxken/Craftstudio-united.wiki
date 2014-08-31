@@ -2,6 +2,12 @@
 
 * [Accueil] (https://github.com/fraxken/Craftstudio-united/wiki) 
 
+### Annexes
+
+* [CraftStudio function]()
+* [GameObject index]()
+* [Storage]()
+
 ### Framework
 
 * [Core](https://github.com/fraxken/Craftstudio-united/wiki/United-core)
