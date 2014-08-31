@@ -116,3 +116,6 @@ En cours de développement. Une class encore très hypothétique.
 
 ### Quel licence ?
 * MIT
+
+### Version actuelle de la framework
+* 1.0 beta
