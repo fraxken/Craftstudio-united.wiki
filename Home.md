@@ -67,14 +67,7 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 **Novice function**
 * [Switch et container](https://github.com/fraxken/Craftstudio-united/wiki/Switch-et-container)
 * [Stride et sous-container]()
-* [Redimension de l'écran]()
 * [Positionnement]()
-
-***
-
-**Animation function [Prochain patch]**
-* [Ajouter une animation]()
-* [Animation par action]()
 
 ***
 
@@ -83,23 +76,6 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 * [Commandes uniques]()
 * [Sous commandes]()
 * [Commandes d'action]()
-
-***
-
-**Input [en développement pour plus tard]**
-* [Vue global]()
-* [Submit et Reset]()
-* [Type texte et déclinaison]()
-* [Traitement de données]()
-
-***
-
-**Librairie [prochain patch]**
-* [Scroll]()
-* [Fade]()
-* [Popup]()
-* [Particules 2D]()
-* [Console]()
 
 ## SceneAction (en pratique) 
 
