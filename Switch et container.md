@@ -78,7 +78,7 @@ Je vous conseille de vous documenter sur les commandes disponibles en stylesheet
 
 La plus importante reste "**switch**" : 
 
-```lua
+```ruby
 CSS.MenuOption = {
     onclick = {
         switch = "Option"
