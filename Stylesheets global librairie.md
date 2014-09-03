@@ -18,6 +18,8 @@ stride | `string` | Permet de changer le stride actif.
 
 Clé | Type possible | Description
 --- | --- | --- 
+left, right, top, bottom | `number` | Permet de positionner un objet dans la zone orthographique (**hud**)
+resize | `boolean` | Permet de réattribuer les valeurs de position lors d'un élargissement de fenêtre.
 zindex | `string` , `number` | Permet de changer la profondeur de l'objet. 
 
 ***
@@ -29,5 +31,13 @@ Clé | Type possible | Description
 scale | `string` , `number` , `table` | Permet de changer le scale de l'objet.
 opacity | `string` , `number` | Permet de changer l'opacité de l'objet.
 model | `string` | Permet de changer le modèle. 
+
+***
+
+#### Autres
+
+Clé | Type possible | Description
+--- | --- | --- 
+action | `function`  | Appelle une sous-function en action.
 
 **Plus de commande à venir dans le prochain patch.** 
