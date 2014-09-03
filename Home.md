@@ -73,9 +73,8 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 
 **Stylesheets**
 * [Commandes d'animation et position](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets-%7C-Position-&-animation)
-* [Commandes uniques]()
-* [Sous commandes]()
-* [Commandes d'action](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets-commande-d'action)
+* [Librairie global]()
+* [Librairie d'action](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets-commande-d'action)
 
 ## SceneAction (en pratique) 
 
