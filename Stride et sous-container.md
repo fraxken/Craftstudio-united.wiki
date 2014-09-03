@@ -1,1 +1,0 @@
-#Stride et sous-container
