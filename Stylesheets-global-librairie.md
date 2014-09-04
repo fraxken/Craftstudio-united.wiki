@@ -39,5 +39,11 @@ model | `string` | Permet de changer le modèle.
 Clé | Type possible | Description
 --- | --- | --- 
 action | `function`  | Appelle une sous-function en action.
+url | `string` | Ouvre un lien web (nouvelle page).
+redirect | `string` | Redirige sur une autre page (si navigateur ouvert).
+echo | `string` | permet de print un texte.
+loadscene | `string` | permet de charger une scène (attention utilise getscene)
+destroy | `string` | détruit un gameObject (CS.Destroy)
+exit | `boolean` `function` | permet de quitter le programme.
 
 **Plus de commande à venir dans le prochain patch.** 
