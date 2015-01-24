@@ -76,10 +76,6 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 * [Librairie global](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets-global-librairie)
 * [Librairie d'action](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets-commande-d'action)
 
-## SceneAction (en pratique) 
-
-En cours de développement. Une class encore très hypothétique. 
-
 ***
 
 ## FAQ
