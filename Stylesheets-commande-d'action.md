@@ -9,7 +9,6 @@ outclick | lorsque l'utilisateur outhover avec un clic actif
 ondoubleclick | lorsque l'utilisateur effectue un double clic
 onhover | lorsque la souris rentre dans le rendue de l'objet
 outhover | lorsque la souris quitte le rendue de l'objet
-next | lors de la prochaine boucle de l'objet
 
 Une commande d'action peut avoir comme attribut une function direct ou bien un ensemble de sous-commandes CSS.
 
