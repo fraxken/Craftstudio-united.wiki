@@ -8,7 +8,7 @@ Switch étant la function UI qui va permettre de déplacer des containers. Preno
 
 ![](http://lib.antarka.com/wiki/container.jpg)
 
-#### Notre script : 
+#### Notre script lié au gameObject "HUD" : 
 
 ```lua
 function Behavior:Awake()
