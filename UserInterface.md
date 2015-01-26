@@ -59,10 +59,6 @@ Screen.SSS | L'axe de l'écran le plus petit.
 
 #### Update()
 
-#### GetTranslation()
-
-#### ScreenSize()
-
 ## Core function
 
 #### Switch(containerName)
@@ -72,13 +68,3 @@ Screen.SSS | L'axe de l'écran le plus petit.
 #### Pos(Object,x,y,resize)
 
 #### Atob(a,b)
-
-## Animation function
-
-#### NewAnimation()
-
-#### StateAnimation()
-
-#### PlayAnimation()
-
-#### TriggerAnimation()
