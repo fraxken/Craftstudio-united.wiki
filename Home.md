@@ -50,7 +50,6 @@ Découvrons ensemble les différentes class et modules, pas d'inquiétude vous n
 * [Font](https://github.com/fraxken/Craftstudio-united/wiki/Font)
 * [Ascii](https://github.com/fraxken/Craftstudio-united/wiki/ASCII)
 * [Lang](https://github.com/fraxken/Craftstudio-united/wiki/Language)
-* [Ray](https://github.com/fraxken/Craftstudio-united/wiki/Ray)
 
 **Annexes :** 
 
@@ -72,7 +71,7 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 ***
 
 **Stylesheets**
-* [Commandes d'animation et position](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets-%7C-Position-&-animation)
+* [Commandes positionnement](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets-%7C-Position-&-animation)
 * [Librairie global](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets-global-librairie)
 * [Librairie d'action](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets-commande-d'action)
 
