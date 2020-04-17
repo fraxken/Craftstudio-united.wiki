@@ -31,9 +31,9 @@ Découvrons ensemble les différentes class et modules, pas d'inquiétude vous n
 
 ## Reference
 
-* [Core de la framework](https://github.com/fraxken/Craftstudio-united/wiki/United-core)
-* [Constructeur de scène.](https://github.com/fraxken/Craftstudio-united/wiki/SceneConstructor)
-* [Tâche de fond](https://github.com/fraxken/Craftstudio-united/wiki/Gestion-des-t%C3%A2ches)
+* [Core du framework](https://github.com/fraxken/Craftstudio-united/wiki/United-core)
+* [Constructeur de scène](https://github.com/fraxken/Craftstudio-united/wiki/SceneConstructor)
+* [Scheduler de tâches](https://github.com/fraxken/Craftstudio-united/wiki/Gestion-des-t%C3%A2ches)
 * [UserInterface](https://github.com/fraxken/Craftstudio-united/wiki/UserInterface)
 * [Stylesheets](https://github.com/fraxken/Craftstudio-united/wiki/Stylesheets)
 
@@ -76,9 +76,3 @@ Dans cette partie nous allons voir en pratique la réalisation d'un HUD avec la 
 * _Constructor[important] tout en haut. (le reste n'a pas de réelle importance).  
 * Le fichier boot avant les fichiers script de jeu. 
 * Les fichiers de jeux tout en bas.
-
-### Quel licence ?
-* MIT
-
-### Version actuelle de la framework
-* 1.0 beta
