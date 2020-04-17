@@ -17,6 +17,26 @@ function Behavior:Awake()
 end
 ```
 
+## Exemple
+Récupération dynamique des containers dans la scène (class UserInterface).
+
+```lua
+if not SceneConstructor.Generate then 
+    SceneConstructor:Scanroom()
+end
+
+-- > On applique une nouvelle position a tout les containers.
+do local R = SceneConstructor:Get("container") 
+    if R ~= false then
+        for i=1, #R do  
+            local PosZ = R[i].transform:GetLocalPosition().z
+            R[i].transform:SetLocalPosition( V3:New( 200 , 0 , PosZ ) ) 
+            R[i]:CreateScriptedBehavior( Craft.FindAsset( "United/Librairie/Core/Container" , "Script" ) , nil ) 
+        end
+    end
+end
+```
+
 ## Les différentes commandes possible.
 
 ### AddTag(tag,value) 
