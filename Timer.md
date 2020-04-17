@@ -12,14 +12,14 @@ Notre but va être d'afficher un "Hello world!" toutes les deux secondes dans le
 
 ```lua
 function Behavior:Awake()
-    self.timer = Timer:New(120,true,nil,function()
-        print("Hello world!")
-    end)
+    self.timer = Timer:New(120)
 end
 
 function Behavior:Update()
     United()
-    self.timer()
+    if self.timer() then
+        print("2 secondes!")
+    end
 end
 ```
 
